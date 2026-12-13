@@ -5,21 +5,21 @@
 class Nanoid < Formula
   desc "A simple, fast, and concurrent command-line tool for generating secure, URL-friendly unique string IDs using the NanoID Go implementation."
   homepage "https://github.com/sixafter/homebrew-nanoid-cli/"
-  version "1.51.0"
+  version "1.52.0"
   license "Apache 2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sixafter/nanoid-cli/releases/download/v1.51.0/nanoid_1.51.0_darwin_amd64.tar.gz"
-      sha256 "506b8e990168d3e2ce4fda7856a07d1b5ea06f1fb6ed1520a10a4291e568eb51"
+      url "https://github.com/sixafter/nanoid-cli/releases/download/v1.52.0/nanoid_1.52.0_darwin_amd64.tar.gz"
+      sha256 "db3d610c0eab67768a9ef556dad4055d2a02cb1e6878c81c0eb5ddd438b7f3ce"
 
       define_method(:install) do
         bin.install "nanoid"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sixafter/nanoid-cli/releases/download/v1.51.0/nanoid_1.51.0_darwin_arm64.tar.gz"
-      sha256 "6f6d7d8c6b72a290d96207769d07d29f25cc8e9d9437c7e83a35943a86452a4a"
+      url "https://github.com/sixafter/nanoid-cli/releases/download/v1.52.0/nanoid_1.52.0_darwin_arm64.tar.gz"
+      sha256 "48bea6ad54c6bf7e54779cdd3e8a54911b93bace1d4ebba220a20a95d0f4b49a"
 
       define_method(:install) do
         bin.install "nanoid"
@@ -29,22 +29,22 @@ class Nanoid < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sixafter/nanoid-cli/releases/download/v1.51.0/nanoid_1.51.0_linux_amd64.tar.gz"
-      sha256 "7c36ace96985e3b4cb71988beccf83967a27333c255e9730c6f9c778fdd13b64"
+      url "https://github.com/sixafter/nanoid-cli/releases/download/v1.52.0/nanoid_1.52.0_linux_amd64.tar.gz"
+      sha256 "0c93467a1b4380afe6c7fdde3fc24f3ed01cd3978190ae30785ae40027cb5fde"
       define_method(:install) do
         bin.install "nanoid"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/sixafter/nanoid-cli/releases/download/v1.51.0/nanoid_1.51.0_linux_armv6.tar.gz"
-      sha256 "40524dfd02a5a92378b8b0089110625d478462602a8a87cc814c7a8efe0d1e18"
+      url "https://github.com/sixafter/nanoid-cli/releases/download/v1.52.0/nanoid_1.52.0_linux_armv6.tar.gz"
+      sha256 "12879adfed17f751d7fa9c5bb6249263e34c01094191808dd508459e763cdad6"
       define_method(:install) do
         bin.install "nanoid"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sixafter/nanoid-cli/releases/download/v1.51.0/nanoid_1.51.0_linux_arm64.tar.gz"
-      sha256 "28c667f764858aba2063ffad99760318fb0bb3b11fe10b94a8976398fe114da7"
+      url "https://github.com/sixafter/nanoid-cli/releases/download/v1.52.0/nanoid_1.52.0_linux_arm64.tar.gz"
+      sha256 "e6a871948dfe2d831480561e3eee812c1324c6054075f304d9eb38a99aa04154"
       define_method(:install) do
         bin.install "nanoid"
       end

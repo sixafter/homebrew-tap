@@ -2,7 +2,7 @@
 
 ## Overview
 
-This tap provides both **Homebrew Formulae** and **Casks** for installing the `nanoid` CLI across multiple platforms and architectures.
+This tap provides both **Homebrew Formulae** and **Casks** for installing the [nanoid-cli](https://github.com/sixafter/nanoid-cli) across multiple platforms and architectures.
 
 ---
 
@@ -14,6 +14,7 @@ Install via cask:
 
 ```bash
 brew tap sixafter/tap
+brew trust sixafter/tap
 brew install --cask nanoid
 ```
 
@@ -46,6 +47,7 @@ Install via formula:
 
 ```bash
 brew tap sixafter/tap
+brew trust sixafter/tap
 brew install nanoid
 ```
 
